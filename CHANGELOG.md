@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [1.15.10] - 2026-12-02
+
+### Dependencies
+
+- update @oneblink/apps-react to [13.8.0-beta.11](https://github.com/oneblink/apps-react/blob/master/CHANGELOG.md) (from [13.7.0-beta.3](https://github.com/oneblink/apps-react/blob/master/CHANGELOG.md))
+
 ## [1.15.9] - 2026-11-19
 
 ### Dependencies
